@@ -9,6 +9,14 @@ author_profile: true
 
 ## Upcoming Events
 
+<ul class="timeline">
+  <li class="timeline-item">
+    <span class="timeline-date">July 12–16, 2027 · The Hague, Netherlands</span>
+    <h3><a href="https://iciam2027.org/">ICIAM 2027</a></h3>
+    <p>11th International Congress on Industrial and Applied Mathematics.</p>
+  </li>
+</ul>
+
 
 
 ## Past Events

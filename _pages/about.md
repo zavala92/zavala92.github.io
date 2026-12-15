@@ -3,73 +3,45 @@ permalink: /
 title: "Hello!"
 excerpt: "About me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-<span class="hero-tagline">Numerical Analysis · Surface PDEs · Fast Solvers</span>
+My name is **Gentian Zavalani**. I am currently a **Wrap-up Postdoc** at the Institute of Numerical Mathematics, [TU Dresden](https://tu-dresden.de/mn/math/numerik), Germany.
 
-<p class="hero-lede" markdown="1">
-My name is **Gentian Zavalani**. I am currently a <strong>Wrap-up Postdoc</strong> at the Institute of Numerical Mathematics, <a href="https://tu-dresden.de/mn/math/numerik">TU Dresden</a>, Germany. I completed my PhD in March 2026 under the supervision of <a href="https://tu-dresden.de/mn/math/numerik/sander/startseite">Oliver Sander</a> and <a href="https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0">Michael Hecht</a>.
-</p>
+I completed my PhD in March 2026 under the supervision of [Oliver Sander](https://tu-dresden.de/mn/math/numerik/sander/startseite) and [Michael Hecht](https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0).
 
-I develop and analyze numerical methods for partial differential equations (PDEs) posed on smooth two-dimensional surfaces. My work is motivated by applications in biology and physics and aims at designing **fast and accurate algorithms for complex geometries**.
+I develop and analyze numerical methods for partial differential equations (PDEs) posed on smooth two-dimensional surfaces. My work is motivated by applications in biology and physics and aims at designing fast and accurate algorithms for complex geometries.
 
-More recently I have been working on **rational approximation**.
+More recently I have been working on rational approximation.
 
 ## Research themes
 
-<div class="theme-cards">
-  <div class="theme-card">
-    <div class="theme-card__icon"><i class="fas fa-draw-polygon"></i></div>
-    <h3>High-order approximation &amp; quadrature</h3>
-    <p>Integration and interpolation on surfaces, rational approximation.</p>
-  </div>
-  <div class="theme-card">
-    <div class="theme-card__icon"><i class="fas fa-bolt"></i></div>
-    <h3> Fast methods</h3>
-    <p>Fast direct solvers for surface PDEs, Hierarchical Poincaré–Steklov (HPS) scheme.</p>
-  </div>
-  <div class="theme-card">
-    <div class="theme-card__icon"><i class="fas fa-water"></i></div>
-    <h3>Dynamics on evolving surfaces</h3>
-    <p>Computational methods for pattern formation and flows on moving geometries.</p>
-  </div>
-</div>
+- **High-order approximation and quadrature.** Integration and interpolation on surfaces, rational approximation.
+- **Fast methods.** Fast direct solvers for surface PDEs using the hierarchical Poincaré–Steklov (HPS) scheme.
+- **Dynamics on evolving surfaces.** Computational methods for pattern formation and flows on moving geometries.
 
-<figure class="figure-strip">
-  <div class="figure-strip__row">
-    <img src="/files/up_1_q.png" alt="Baseline Turing pattern" />
-    <img src="/files/v1_q1_-0.55.png" alt="Pattern with linear coupling" />
-    <img src="/files/v1_q2_0.55.png" alt="Pattern with quadratic coupling" />
-    <img src="/files/v1_q3_-0.55.png" alt="Pattern with cubic coupling" />
+<figure class="turing">
+  <div>
+    <a class="image-popup" href="/files/up_1_q.png"><img src="/files/up_1_q.png" alt="Baseline Turing pattern" width="1120" height="840"></a>
+    <a class="image-popup" href="/files/v1_q1_-0.55.png"><img src="/files/v1_q1_-0.55.png" alt="Pattern with linear coupling" width="1120" height="840"></a>
+    <a class="image-popup" href="/files/v1_q2_0.55.png"><img src="/files/v1_q2_0.55.png" alt="Pattern with quadratic coupling" width="1120" height="840"></a>
+    <a class="image-popup" href="/files/v1_q3_-0.55.png"><img src="/files/v1_q3_-0.55.png" alt="Pattern with cubic coupling" width="1120" height="840"></a>
   </div>
-  <figcaption>
-    <strong>Interacting Turing systems.</strong> Left to right: baseline pattern, and patterns produced by linear, quadratic, and cubic coupling.
-  </figcaption>
+  <figcaption><strong>Interacting Turing systems.</strong> From left to right, the baseline pattern and the patterns produced by linear, quadratic, and cubic coupling.</figcaption>
 </figure>
 
-<div class="video-feature">
-  <div class="video-feature__media">
-    <video controls autoplay muted loop playsinline>
-      <source src="/files/vortex_hps_sphere_n.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
-  </div>
-  <div class="video-feature__text">
-    <p>
-      <strong>Surface vortex roll-up with HPS.</strong><br>
-      High-order HPS simulation of incompressible vorticity dynamics on a spherical surface.
-      A perturbed equatorial vortex sheet self-organizes into coherent moving vortices.
-    </p>
-  </div>
-</div>
+<figure class="vortex">
+  <video controls autoplay muted loop playsinline width="900" height="748" aria-label="Surface vortex roll-up with HPS">
+    <source src="/files/vortex_hps_sphere_n.mp4" type="video/mp4">
+    <a href="/files/vortex_hps_sphere_n.mp4">View the simulation (MP4)</a>
+  </video>
+  <figcaption><strong>Surface vortex roll-up with HPS.</strong> High-order HPS simulation of incompressible vorticity dynamics on a spherical surface. A perturbed equatorial vortex sheet self-organizes into coherent moving vortices.</figcaption>
+</figure>
 
 ## Teaching
 
-<div class="highlight-card" markdown="1">
-📘 **Winter Semester 2025/26:** I taught a course on **Approximation Theory** at [TU Dresden](https://tu-dresden.de/mn/math/numerik), covering the theoretical foundations and practical aspects of function approximation and interpolation — high-order polynomials, trigonometric series, and rational functions.
+In the winter semester of 2025/26, I taught a course on **Approximation Theory** at [TU Dresden](https://tu-dresden.de/mn/math/numerik). The course covered the theoretical foundations and practical aspects of function approximation and interpolation with high-order polynomials, trigonometric series, and rational functions.
 
-📝 Lecture notes: ["Notes on Approximation Theory"](/files/Notes%20on%20Approximation%20Theory.pdf){:target="_blank"}
-</div>
+[Notes on Approximation Theory](/files/Notes%20on%20Approximation%20Theory.pdf){:target="_blank" rel="noopener"} (PDF)

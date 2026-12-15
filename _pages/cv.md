@@ -15,7 +15,7 @@ redirect_from:
 
   Institute of Numerical Mathematics and CASUS
 
-  Thesis: *Spectral Discretizations on Curved Surfaces: High-Order Methods for Integration and PDE Solvers*
+  Thesis: *Spectral Discretizations on Surfaces: High-Order Methods for Integration and PDE Solvers*
 
 - **MSc in Mathematical Engineering**, Polytechnic University of Tirana, Albania (2015)  
   Thesis: *Finite Element Methods for Stationary Problems with Non-Homogeneous Dirichlet Conditions*  

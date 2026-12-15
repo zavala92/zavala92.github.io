@@ -13,7 +13,7 @@ redirect_from:
 
 - **PhD in Mathematics**, TU Dresden, Germany
 
-  Institute of Numerical Mathematics and CASUS
+  Institute of Numerical Mathematics
 
   Thesis: *Spectral Discretizations on Surfaces: High-Order Methods for Integration and PDE Solvers*
 

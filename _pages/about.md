@@ -8,19 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-My name is **Gentian Zavalani**. I am currently a **Wrap-up Postdoc** at the Institute of Numerical Mathematics, [TU Dresden](https://tu-dresden.de/mn/math/numerik), Germany.
+My name is **Gentian Zavalani**. I completed my PhD in March 2026 under the supervision of [Oliver Sander](https://tu-dresden.de/mn/math/numerik/sander/startseite) and [Michael Hecht](https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0) at [TU Dresden](https://tu-dresden.de/mn/math/numerik), Germany.
 
-I completed my PhD in March 2026 under the supervision of [Oliver Sander](https://tu-dresden.de/mn/math/numerik/sander/startseite) and [Michael Hecht](https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0).
+My research interests lie in numerical analysis and approximation theory. I develop high-order methods for numerical integration and fast direct solvers for partial differential equations on surfaces.
 
-I develop and analyze numerical methods for partial differential equations (PDEs) posed on smooth two-dimensional surfaces. My work is motivated by applications in biology and physics and aims at designing fast and accurate algorithms for complex geometries.
-
-More recently I have been working on rational approximation.
-
-## Research themes
-
-- **High-order approximation and quadrature.** Integration and interpolation on surfaces, rational approximation.
-- **Fast methods.** Fast direct solvers for surface PDEs using the hierarchical Poincaré–Steklov (HPS) scheme.
-- **Dynamics on evolving surfaces.** Computational methods for pattern formation and flows on moving geometries.
+More recently, questions arising in numerical integration have led me to the beautiful subject of rational approximation.
 
 <figure class="turing">
   <div>

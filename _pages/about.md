@@ -10,7 +10,7 @@ redirect_from:
 
 My name is **Gentian Zavalani**. I completed my PhD in March 2026 under the supervision of [Oliver Sander](https://tu-dresden.de/mn/math/numerik/sander/startseite) and [Michael Hecht](https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0) at [TU Dresden](https://tu-dresden.de/mn/math/numerik), Germany.
 
-My research interests lie in numerical analysis, approximation theory and scientific computing. I am particularly interested in numerical integration and the numerical solution of partial differential equations on surfaces.
+My research lies at the intersection of numerical analysis, partial differential equations, and scientific computing. I am particularly interested in numerical integration and the numerical solution of partial differential equations on surfaces.
 
 More recently, my work on numerical integration has led me to the beautiful subject of rational approximation.
 

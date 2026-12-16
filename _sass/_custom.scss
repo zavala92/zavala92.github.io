@@ -82,40 +82,97 @@ body { padding-bottom: 1em; }
   .masthead__theme-toggle { order: -1; margin: 0; }
 }
 
-.turing, .vortex {
-  margin: 1.5em 0;
-  figcaption {
-    margin: 0;
-    font: inherit;
-    color: inherit;
-  }
-}
+// Illustrated research topics on the homepage.
+.home-research {
+  margin-bottom: 1.5em;
 
-.turing {
-  display: block;
-  text-align: center;
-  > div {
+  article {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    width: 90%;
-    margin: 0 auto 0.4em;
-    background: white;
+    grid-template-columns: 39% minmax(0, 1fr);
+    gap: 1.65em;
+    align-items: center;
   }
-  img { display: block; margin: 0; height: auto; }
+
+  article + article {
+    margin-top: 1.75em;
+    padding-top: 1.75em;
+    border-top: 1px solid var(--global-border-color);
+  }
+
+  h3 { margin: 0 0 0.55em; }
+  p { margin: 0; }
+  p + p { margin-top: 0.75em; }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .integration-figures {
+    display: grid;
+    gap: 1em;
+    img:first-child { width: 82%; margin: auto; }
+  }
+
+  @media (max-width: 680px) {
+    article {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1em;
+    }
+
+    article > :first-child {
+      width: 85%;
+      max-width: 320px;
+      margin: 0 auto;
+    }
+  }
 }
 
-.vortex {
-  display: grid;
-  grid-template-columns: 40% minmax(0, 1fr);
-  gap: 1.5em;
-  align-items: center;
-
-  video { display: block; width: 100%; height: auto; }
+// Keep research figures static in both themes, including older linked markup.
+.home-research img,
+.home-research .image-popup {
+  pointer-events: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
-@media (max-width: 560px) {
-  .turing > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .vortex { grid-template-columns: 1fr; gap: 0.75em; }
-  .vortex video { max-width: 340px; margin: auto; }
-  .vortex figcaption { text-align: center; }
+// Homepage only. The filters in _pages/about.md map white to #151c24.
+html[data-theme="dark"]:has(.home-research) {
+  --global-bg-color: #151c24;
+  --global-base-color: #151c24;
+  --global-footer-bg-color: #151c24;
+  --global-text-color: #dce4ec;
+  --global-text-color-light: #adbcca;
+  --global-border-color: #344352;
+  --global-dark-border-color: #344352;
+  --global-link-color: #7dd8ec;
+  --global-link-color-visited: #a4caed;
+  --global-link-color-hover: #c1eff8;
+
+  .sidebar .fa-github { color: inherit; }
+
+  .page__content {
+    h2, h3 { color: #f3f6fa; }
+    a {
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      text-decoration-color: rgba(125, 216, 236, 0.45);
+      &:hover, &:focus { text-decoration-color: currentColor; }
+    }
+  }
+
+  .home-research {
+    img {
+      filter: url("#night-plot");
+      transition: none;
+      box-shadow: none;
+    }
+    img[src$="Swiss_cheese.png"], img[src$="rd_other.png"] {
+      filter: url("#night-surface");
+    }
+  }
 }

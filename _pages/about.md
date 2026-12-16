@@ -39,6 +39,7 @@ More recently, my work on numerical integration has led me to the beautiful subj
       </filter>
     </defs>
   </svg>
+
   <article>
     <div class="integration-figures">
       <img draggable="false" src="/files/Swiss_cheese.png" alt="Gaussian curvature on the Swiss cheese surface, discretized with 2,944 triangles" width="1072" height="782">
@@ -46,23 +47,31 @@ More recently, my work on numerical integration has led me to the beautiful subj
     </div>
     <div>
       <h3>Surface integration</h3>
+
       <p>In collaboration with <a href="https://tu-dresden.de/mn/math/numerik/sander/startseite">Oliver Sander</a> and <a href="https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0">Michael Hecht</a>, I have developed a <a href="https://epubs.siam.org/doi/full/10.1137/24M1707274" title="High-Order Integration on Regular Triangulated Manifolds Reaches Super-Algebraic Approximation Rates through Cubical Re-parameterizations">high-order method for integrating functions over triangulated manifolds</a>. We reparametrize the triangulation as a cubical mesh and interpolate both the integrand and the volume element on Chebyshev–Lobatto grids. Michael Hecht and I have also developed a <a href="https://link.springer.com/chapter/10.1007/978-3-031-86169-7_51" title="High-Order Numerical Integration on Regular Embedded Surfaces">quadrature scheme for closed surfaces</a> that combines spectral differentiation with Clenshaw–Curtis quadrature.</p>
-      <p>With Elima Shehu and Michael Hecht, I have shown how cancellation on symmetric triangulations gives <a href="https://link.springer.com/article/10.1007/s40314-024-02611-y" title="A Note on the Rate of Convergence of Integration Schemes for Closed Surfaces">an extra order of accuracy in surface integration</a> for even polynomial degrees. With Hanne Hardering and Simon Praetorius, I have extended this analysis to <a href="https://arxiv.org/pdf/2607.29466" title="Odd behaviour of even geometries: an explanation for superconvergent geometric consistency errors">weighted integrals involving surface normals and curvature</a>.</p>
+
+      <p>With <a href="https://elimashehu.github.io/">Elima Shehu</a> and <a href="https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0">Michael Hecht</a>, I have shown how cancellation on symmetric triangulations gives <a href="https://link.springer.com/article/10.1007/s40314-024-02611-y" title="A Note on the Rate of Convergence of Integration Schemes for Closed Surfaces">an extra order of accuracy in surface integration</a> for even polynomial degrees. With <a href="https://tu-dresden.de/mn/math/numerik/das-institut/beschaeftigte/hanne.hardering?set_language=en">Hanne Hardering</a> and <a href="https://simon-praetorius.me/">Simon Praetorius</a>, I have extended this analysis to <a href="https://arxiv.org/pdf/2607.29466" title="Odd behaviour of even geometries: an explanation for superconvergent geometric consistency errors">weighted integrals involving surface normals and curvature</a>.</p>
     </div>
   </article>
+
   <article>
     <img draggable="false" src="/files/rd_other.png" alt="Activator concentration at times 0, 20 and 200 on a surface of genus five (top) and a tube around a trefoil knot (bottom)" width="1920" height="1465">
     <div>
       <h3>Fast solvers for surface PDEs</h3>
+
       <p>I have developed a <a href="https://arxiv.org/abs/2604.03097">fast direct solver for elliptic PDEs on triangulated surfaces</a> based on the hierarchical Poincaré–Steklov (HPS) method. The solver uses spectral collocation with Proriol–Koornwinder–Dubiner polynomials on each triangle.</p>
+
       <p>In collaboration with <a href="https://sites.google.com/view/prof-dr-michael-hecht/home?authuser=0">Michael Hecht</a>, I have developed a second formulation, square-squeezed HPS (SS-HPS), which preserves the tensor-product Chebyshev grid of quadrilateral HPS. I have applied these methods to a range of stationary and time-dependent problems on surfaces, including the Laplace–Beltrami and biharmonic equations, variable-coefficient elliptic equations, and reaction–diffusion systems. I have also studied pattern formation in coupled Turing systems.</p>
     </div>
   </article>
+
   <article>
     <img draggable="false" src="/files/starfish-cubature.png" alt="Red cubature nodes tracing five arms inside the blue boundary of a starfish-shaped domain" width="1116" height="862">
     <div>
       <h3>Cubature from rational approximation</h3>
+
       <p>I have developed a <a href="https://doi.org/10.1093/imanum/drag161">method for constructing cubature rules</a> for analytic functions on planar domains based on the Cauchy–Green formula and the AAA algorithm. For area integrals, the method approximates <i style="text-decoration: overline" aria-label="z bar">z</i> on the boundary by a rational function whose interior poles and residues determine the cubature nodes and weights.</p>
+
       <p>I have applied this method to the numerical recovery of classical quadrature identities and the evaluation of nearly singular logarithmic and Cauchy volume potentials. An interesting feature of the method is that the computed nodes often trace out the analytic skeleton of the domain.</p>
     </div>
   </article>

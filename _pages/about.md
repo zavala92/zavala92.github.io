@@ -24,13 +24,13 @@ More recently, questions arising in numerical integration have led me to the bea
   <figcaption><strong>Interacting Turing systems.</strong> From left to right, the baseline pattern and the patterns produced by linear, quadratic, and cubic coupling.</figcaption>
 </figure>
 
-<figure class="vortex">
+<!-- <figure class="vortex">
   <video controls autoplay muted loop playsinline width="900" height="748" aria-label="Surface vortex roll-up with HPS">
     <source src="/files/vortex_hps_sphere_n.mp4" type="video/mp4">
     <a href="/files/vortex_hps_sphere_n.mp4">View the simulation (MP4)</a>
   </video>
   <figcaption><strong>Surface vortex roll-up with HPS.</strong> High-order HPS simulation of incompressible vorticity dynamics on a spherical surface. A perturbed equatorial vortex sheet self-organizes into coherent moving vortices.</figcaption>
-</figure>
+</figure> -->
 
 ## Teaching
 
